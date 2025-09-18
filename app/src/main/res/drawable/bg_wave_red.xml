@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="800dp"
+    android:viewportWidth="200"
+    android:viewportHeight="800">
+
+    <!-- Pink filled wave -->
+    <path
+        android:fillColor="#F8B6B6"
+        android:pathData="
+            M0,0
+            L0,800
+            0,800
+            C17,750 150,650 120,550
+            C90,450 110,320 160,250
+            C190,180 10,100 140,0
+            Z" />
+
+    <!-- Red stroke outline -->
+    <path
+        android:strokeColor="#FF3B3B"
+        android:strokeWidth="3"
+        android:fillColor="@android:color/transparent"
+        android:pathData="
+            M140,0
+            C10,100 190,180 160,250
+            C110,320 90,450 120,550
+            C150,650 17,750 0,800" />
+</vector>

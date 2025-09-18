@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Circular Background -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M32,0
+        a32,32 0 1,0 0,64
+        a32,32 0 1,0 0,-64" />
+
+    <!-- Head -->
+    <path
+        android:fillColor="#FFD5B8"
+        android:pathData="M32,8
+            a12,12 0 1,0 0,24
+            a12,12 0 1,0 0,-24" />
+
+    <!-- Hair / Cap -->
+    <path
+        android:fillColor="#3C2A25"
+        android:pathData="M20,18
+            q12,-12 24,0
+            v4
+            q-12,-8 -24,0z" />
+
+    <!-- Body -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M16,40
+            q16,-8 32,0
+            v16h-32z" />
+</vector>

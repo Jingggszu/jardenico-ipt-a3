@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">JingApp</string>
+    <string name="welcome_text">Welc<font color='#F8B6B6'>ome</font></string>
+</resources>
+
